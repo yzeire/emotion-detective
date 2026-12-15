@@ -1,0 +1,163 @@
+{
+  "evaluated": true,
+  "model_version": "berturk-emotion-v1.0",
+  "base_model": "dbmdz/bert-base-turkish-cased",
+  "evaluated_at": "2026-12-13T14:33:14.030746+00:00",
+  "dataset": {
+    "source": "turkish_emotion_v1.csv (Proje ekibi tarafından etiketlenen kurgu Türkçe veri seti)",
+    "license": "MIT",
+    "split_method": "Stratified 70% train / 15% validation / 15% test (random_state=42)",
+    "train_size": 756,
+    "val_size": 162,
+    "test_size": 162
+  },
+  "hyperparameters": {
+    "epochs": 5,
+    "batch_size": 16,
+    "learning_rate": 3e-05,
+    "max_length": 96,
+    "weight_decay": 0.01,
+    "seed": 42
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.5864,
+      "val_loss": 0.9469,
+      "val_accuracy": 0.8272,
+      "val_macro_f1": 0.8235
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4924,
+      "val_loss": 0.1526,
+      "val_accuracy": 0.9506,
+      "val_macro_f1": 0.9499
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.061,
+      "val_loss": 0.0901,
+      "val_accuracy": 0.9691,
+      "val_macro_f1": 0.969
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0112,
+      "val_loss": 0.0602,
+      "val_accuracy": 0.9753,
+      "val_macro_f1": 0.9751
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0081,
+      "val_loss": 0.0737,
+      "val_accuracy": 0.9691,
+      "val_macro_f1": 0.9686
+    }
+  ],
+  "test_metrics": {
+    "test_loss": 0.0821,
+    "accuracy": 0.963,
+    "macro_f1": 0.9628,
+    "weighted_f1": 0.9628,
+    "per_class": {
+      "Öfke": {
+        "precision": 1.0,
+        "recall": 0.8889,
+        "f1": 0.9412,
+        "support": 27
+      },
+      "Korku / endişe": {
+        "precision": 0.9286,
+        "recall": 0.963,
+        "f1": 0.9455,
+        "support": 27
+      },
+      "Üzüntü": {
+        "precision": 0.9286,
+        "recall": 0.963,
+        "f1": 0.9455,
+        "support": 27
+      },
+      "Şaşkınlık": {
+        "precision": 0.963,
+        "recall": 0.963,
+        "f1": 0.963,
+        "support": 27
+      },
+      "Mutluluk": {
+        "precision": 0.9643,
+        "recall": 1.0,
+        "f1": 0.9818,
+        "support": 27
+      },
+      "Nötr": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 27
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Öfke",
+        "Korku / endişe",
+        "Üzüntü",
+        "Şaşkınlık",
+        "Mutluluk",
+        "Nötr"
+      ],
+      "matrix": [
+        [
+          24,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          26,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          26,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          26,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          27
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "case_id": "case_001",
+  "title": "Vaka 001: Kayıp Lodos",
+  "subtitle": "Duygusal ipuçlarıyla gizem çözme oyunu",
+  "location": "Üniversite Teknoloji Sergisi — Ana Salon",
+  "incident_time": "20.45",
+  "summary": "Üniversitenin teknoloji sergisinde sergilenen “Lodos” adlı küçük bir çevresel sensör prototipi, akşam 20.45’te kilitli vitrininde bulunamaz. Sergi alanında üç kişi vardır. İlk bakışta olay hırsızlık gibi görünür; ancak ifadeleri, teknik kayıtları ve fiziksel kanıtları birleştirerek prototipin gerçekten çalınıp çalınmadığını, kimin, ne zaman ve neden taşıdığını ortaya çıkarmalısınız.",
+  "briefing_objectives": [
+    "Üç tanığın (Mert, Derya, Ege) profilini inceleyin ve her birine sorular yöneltin.",
+    "Yapay zekâ duygu analizini yalnızca dilsel bir ipucu olarak değerlendirin; asla tek başına suçlama sebebi yapmayın.",
+    "Zaman çizelgesi, erişim kayıtları, sensör logu, bakım notu ve fiziksel izleri toplayıp şüphelilerle ilişkilendirin.",
+    "Final kararında sorumlu kişiyi, olayın gerçek nedenini ve en az iki dayanak kanıtı seçin."
+  ],
+  "initial_timeline": [
+    {
+      "time": "20.30",
+      "event": "Ege Demir, Lodos prototipini sergi vitrinine bıraktığını ve laboratuvara geçtiğini belirtir.",
+      "source": "İlk ifade"
+    },
+    {
+      "time": "20.38 - 20.50",
+      "event": "Sergi salonunda kısa süreli aydınlatma dalgalanması ve teknik hareketlilik yaşanır.",
+      "source": "Olay yeri kaydı"
+    },
+    {
+      "time": "20.45",
+      "event": "Vitrin kontrol edildiğinde Lodos prototipinin yerinde olmadığı fark edilir.",
+      "source": "Olay başlangıcı"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "mert",
+      "name": "Mert Akın",
+      "role": "Elektronik Teknisyeni",
+      "avatar_initials": "MA",
+      "accent_color": "amber",
+      "relations": "Sergi vitrininin teknik kurulumundan ve bakım anahtarından sorumludur.",
+      "initial_statement": "Olay sırasında elektrik panosunu kontrol ediyordum. Vitrinin kilitli olması gerekiyordu, prototipi kimin aldığını bilmiyorum.",
+      "questions": [
+        {
+          "id": "mert_q1",
+          "question": "20.40 civarında neredeydiniz?",
+          "answer": "Ben sadece sigorta panosuna baktım. Vitrinin yanına uğramadım, neden sürekli benim bulunduğum yeri soruyorsunuz?"
+        },
+        {
+          "id": "mert_q2",
+          "question": "Vitrine yaklaştınız mı?",
+          "answer": "Bakım sorumluluğu bende olduğu için herkes bana bakıyor ama ya cihaz zarar gördüyse ve suçu bana atarlarsa diye çok tedirginim."
+        },
+        {
+          "id": "mert_q3",
+          "question": "Işıklar gidip geldiğinde ne yaptınız?",
+          "answer": "Işıklar dalgalanınca panoya koştum, o sırada soğutma uyarısını fark edince açıkçası ne yapacağımı şaşırdım."
+        },
+        {
+          "id": "mert_q4",
+          "question": "Bakım dolabıyla ilişkiniz nedir?",
+          "answer": "Bakım dolabının anahtarı bana zimmetli. Eğer içeride bir eksiklik varsa kariyerim açısından çok endişeleniyorum, yanlış anlaşılmaktan korkuyorum."
+        }
+      ]
+    },
+    {
+      "id": "derya",
+      "name": "Derya Yılmaz",
+      "role": "Etkinlik Koordinatörü",
+      "avatar_initials": "DY",
+      "accent_color": "teal",
+      "relations": "Ziyaretçi girişini, kayıt tabletini ve sergi sunum akışını yönetir.",
+      "initial_statement": "Işıkların kısa süre gidip geldiği sırada ziyaretçi girişindeki masadaydım. Salondaki vitrin alanına geçmedim.",
+      "questions": [
+        {
+          "id": "derya_q1",
+          "question": "20.40 civarında neredeydiniz?",
+          "answer": "Saat yirmi kırk civarında zemin kattaki ziyaretçi giriş bankosunda kayıt tabletinden liste kontrolü yapıyordum."
+        },
+        {
+          "id": "derya_q2",
+          "question": "Vitrine yaklaştınız mı?",
+          "answer": "Ne, vitrinin içi tamamen boş mu? Az önce sunum hazırlığı için yerindeydi, nasıl olabilir böyle bir şey!"
+        },
+        {
+          "id": "derya_q3",
+          "question": "Işıklar gidip geldiğinde ne yaptınız?",
+          "answer": "Bir anda ışıklar gidip gelince çok şaşırdım ama ziyaretçilerin panik olmaması için giriş kapısında beklemeye devam ettim."
+        },
+        {
+          "id": "derya_q4",
+          "question": "Bakım dolabıyla ilişkiniz nedir?",
+          "answer": "Bakım dolabına hiç erişimim yok, anahtarı da taşımıyorum. Sadece etkinlik akışı ve misafir kayıtlarından sorumluyum."
+        }
+      ]
+    },
+    {
+      "id": "ege",
+      "name": "Ege Demir",
+      "role": "Araştırma Stajyeri",
+      "avatar_initials": "ED",
+      "accent_color": "indigo",
+      "relations": "Lodos prototipinin sensör kalibrasyonuna ve yazılım testlerine yardım etmiştir.",
+      "initial_statement": "Prototipi 20.30’da vitrine bıraktım ve doğrudan üst kattaki laboratuvara döndüm. Olay anında salonda değildim.",
+      "questions": [
+        {
+          "id": "ege_q1",
+          "question": "20.40 civarında neredeydiniz?",
+          "answer": "Saat yirmi otuz sekizde kartımı okutup laboratuvara girdim ve bilgisayar başında ölçüm verilerini düzenliyordum."
+        },
+        {
+          "id": "ege_q2",
+          "question": "Vitrine yaklaştınız mı?",
+          "answer": "Her aksaklıkta ilk olarak stajyerlerin üzerine geliyorsunuz, ben prototipi saatinde teslim edip oradan ayrıldım!"
+        },
+        {
+          "id": "ege_q3",
+          "question": "Işıklar gidip geldiğinde ne yaptınız?",
+          "answer": "Laboratuvarda çalışırken aydınlatma bir anlığına titredi ama bilgisayarların kesintisiz güç kaynağı devrede olduğu için işime devam ettim."
+        },
+        {
+          "id": "ege_q4",
+          "question": "Bakım dolabıyla ilişkiniz nedir?",
+          "answer": "Bakım dolabıyla hiçbir ilgim yok. Aylardır emek verdiğimiz prototipin kaybolmuş olması beni gerçekten çok üzdü."
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "K1",
+      "title": "Isı sensörü kaydı",
+      "category": "Sensör Kaydı",
+      "timestamp": "20.39",
+      "summary": "20.39’da vitrinin sıcaklığı uyarı seviyesine çıkar.",
+      "details": "Vitrin içi çevresel log dosyasında saat 20.39 itibarıyla soğutma fanı devrinin düştüğü ve iç sıcaklığın 48°C uyarı eşiğinin üzerine çıktığı görülüyor.",
+      "hint": "Prototipin yerinden alınması için teknik bir güvenlik gerekçesi olabilir mi?"
+    },
+    {
+      "id": "K2",
+      "title": "Bakım dolabı erişim kaydı",
+      "category": "Erişim Kaydı",
+      "timestamp": "20.44",
+      "summary": "20.44’te bakım anahtarıyla güvenlik dolabı açılmıştır; anahtar Mert’e zimmetlidir.",
+      "details": "Elektronik kilit denetim kaydına göre yan koridordaki yangına dayanıklı güvenlik dolabı 20.44’te Mert Akın’a zimmetli bakım anahtarıyla açılıp kilitlenmiştir.",
+      "hint": "Mert’in prototipi güvenli bir yere taşıdığına dair doğrulanabilir iz."
+    },
+    {
+      "id": "K3",
+      "title": "Koruyucu kumaş lifi",
+      "category": "Fiziksel İz",
+      "timestamp": "20.45",
+      "summary": "Vitrinin içinde bulunan lif, güvenlik dolabındaki koruyucu örtüyle eşleşir.",
+      "details": "Vitrin tabanında tespit edilen gri antistatik kumaş lifi, yalnızca güvenlik dolabının içindeki koruyucu örtüde kullanılmaktadır.",
+      "hint": "Prototipin dolap ile vitrin arasında taşındığını fiziksel olarak destekler."
+    },
+    {
+      "id": "K4",
+      "title": "Giriş tablet kaydı",
+      "category": "Zaman Çizelgesi",
+      "timestamp": "20.41",
+      "summary": "Derya 20.41’de ziyaretçi girişinde işlem yapmaktadır.",
+      "details": "Ziyaretçi kayıt tabletinin sistem günlüğü, Derya Yılmaz’ın kullanıcı oturumuyla 20.41’de üç ziyaretçi çıkışı onayladığını doğrulamaktadır.",
+      "hint": "Derya’nın olay anındaki konumunu zaman çizelgesiyle doğrular."
+    },
+    {
+      "id": "K5",
+      "title": "Laboratuvar erişim kaydı",
+      "category": "Erişim Kaydı",
+      "timestamp": "20.38 - 20.50",
+      "summary": "Ege’nin laboratuvar kapısı 20.38-20.50 aralığında kartıyla açılıp kapanmıştır.",
+      "details": "Üst kat araştırma laboratuvarı kart okuyucu logları Ege Demir’in 20.38’de içeri girdiğini ve 20.50’ye kadar çıkış yapmadığını göstermektedir.",
+      "hint": "Ege’nin anlatımını zaman çizelgesiyle sınar ve elenmesini sağlar."
+    },
+    {
+      "id": "K6",
+      "title": "Taslak bakım notu",
+      "category": "Bakım Notu",
+      "timestamp": "20.42",
+      "summary": "Mert’in hesabında 20.42’de “fan arızası / prototipi güvene al” notu taslağı oluşmuştur.",
+      "details": "Bakım takip uygulamasının otomatik taslak kaydında Mert’in hesabından saat 20.42’de gönderilmemiş bir not taslağı bulunmuştur: “fan arızası / prototipi güvene al”.",
+      "hint": "Mert’in niyetini ve neden hemen raporlamadığını açıklar."
+    }
+  ],
+  "decision_options": {
+    "suspects": [
+      { "id": "mert", "label": "Mert Akın (Elektronik Teknisyeni)" },
+      { "id": "derya", "label": "Derya Yılmaz (Etkinlik Koordinatörü)" },
+      { "id": "ege", "label": "Ege Demir (Araştırma Stajyeri)" }
+    ],
+    "reasons": [
+      {
+        "id": "safety_move",
+        "label": "Soğutma fanı arızası ve sıcaklık artışı nedeniyle prototipi korumak için güvenlik dolabına taşıdı; bakım hatasından suçlanmaktan korktuğu için hemen raporlamadı."
+      },
+      {
+        "id": "theft_profit",
+        "label": "Prototipi satmak veya izinsiz sahiplenmek amacıyla vitrinden çaldı."
+      },
+      {
+        "id": "sabotage",
+        "label": "Sergiyi sabote etmek ve ekibi zor durumda bırakmak için cihazı sakladı."
+      },
+      {
+        "id": "accident_hide",
+        "label": "Cihazı yanlışlıkla düşürüp kırdığı için parçalarını gizledi."
+      }
+    ]
+  },
+  "secret_solution": {
+    "responsible_suspect_id": "mert",
+    "correct_reason_id": "safety_move",
+    "required_evidence_ids": ["K1", "K2", "K6"],
+    "supporting_evidence_ids": ["K3"],
+    "explanation": "Lodos’u Mert çalmamıştır. 20.39’da vitrindeki soğutma fanı arızalanmış ve sıcaklık uyarı seviyesine çıkmıştır (K1). Mert, prototipin zarar görmesini önlemek için 20.42’de bakım notu taslağı açmış (K6) ve 20.44’te zimmetli bakım anahtarıyla cihazı yangına dayanıklı güvenlik dolabına taşımıştır (K2, K3). Bakım hatası nedeniyle sorumlu tutulma korkusu yüzünden bunu hemen raporlamamış ve sorguda gergin/çekingen ifadeler vermiştir. Derya’nın 20.41 giriş tableti kaydı (K4) ve Ege’nin 20.38-20.50 laboratuvar erişim kaydı (K5) ise diğer iki şüphelinin olay anında vitrin alanında olmadığını doğrulamaktadır."
+  }
+}

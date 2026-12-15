@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# ML Artifacts & Large Checkpoints (tracked via Git LFS or external model registry if large)
+ml/artifacts/checkpoints/
+ml/artifacts/*/checkpoint-*
+*.pt
+*.bin
+*.safetensors
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Database / local state
+*.db
+*.sqlite3

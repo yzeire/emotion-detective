@@ -1,0 +1,58 @@
+{
+  "total_samples": 1080,
+  "empty_removed": 0,
+  "duplicates_removed": 0,
+  "num_classes": 6,
+  "labels": [
+    "Öfke",
+    "Korku / endişe",
+    "Üzüntü",
+    "Şaşkınlık",
+    "Mutluluk",
+    "Nötr"
+  ],
+  "overall_distribution": {
+    "Öfke": 180,
+    "Korku / endişe": 180,
+    "Üzüntü": 180,
+    "Şaşkınlık": 180,
+    "Mutluluk": 180,
+    "Nötr": 180
+  },
+  "splits": {
+    "train": {
+      "count": 756,
+      "distribution": {
+        "Korku / endişe": 126,
+        "Nötr": 126,
+        "Üzüntü": 126,
+        "Öfke": 126,
+        "Şaşkınlık": 126,
+        "Mutluluk": 126
+      }
+    },
+    "val": {
+      "count": 162,
+      "distribution": {
+        "Nötr": 27,
+        "Şaşkınlık": 27,
+        "Üzüntü": 27,
+        "Korku / endişe": 27,
+        "Öfke": 27,
+        "Mutluluk": 27
+      }
+    },
+    "test": {
+      "count": 162,
+      "distribution": {
+        "Öfke": 27,
+        "Korku / endişe": 27,
+        "Şaşkınlık": 27,
+        "Mutluluk": 27,
+        "Nötr": 27,
+        "Üzüntü": 27
+      }
+    }
+  },
+  "split_ratio": "70% train / 15% val / 15% test (stratified, random_state=42)"
+}

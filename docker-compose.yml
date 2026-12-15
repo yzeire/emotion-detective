@@ -1,0 +1,14 @@
+services:
+  emotion-detective:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=production
+      - MODEL_DIR=ml/artifacts/emotion-berturk
+      - MODEL_VERSION=berturk-emotion-v1.0
+      - CONFIDENCE_THRESHOLD=0.45
+      - MAX_TEXT_LENGTH=500
+    restart: unless-stopped
